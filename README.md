@@ -140,6 +140,7 @@ Notes, tasks, meetings, and the glue between them.
 - **[Logseq](https://logseq.com/)** — Outliner that stores notes as plain Markdown files you keep, with backlinks between them. `Open Source` `Windows` `macOS` `Linux` `iOS` `Android`
 - **[Notion](https://www.notion.com/)** — Documents, databases, and wikis in one workspace. Personal use is free with unlimited pages. `Freemium` `Web` `Windows` `macOS` `iOS` `Android`
 - **[Obsidian](https://obsidian.md/)** — Markdown notes stored in a local folder, with a large plugin ecosystem. Free for personal use. `Freemium` `Windows` `macOS` `Linux` `iOS` `Android`
+- **[ReMynd](https://remyndai.com/)** — macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support. `Freemium` `macOS`
 - **[Otter.ai](https://otter.ai/)** — Joins meetings and produces a searchable transcript with a summary. Free plan covers a monthly minute allowance. `Freemium` `Web` `iOS` `Android`
 - **[Raycast](https://www.raycast.com/)** — Keyboard launcher for macOS with extensions, clipboard history, and snippets. Core features are free. `Freemium` `Windows` `macOS`
 - **[Reclaim](https://reclaim.ai/)** — Finds calendar time for habits and tasks and moves them when meetings land on top. `Freemium` `Web`
