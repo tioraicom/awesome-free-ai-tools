@@ -59,6 +59,8 @@ General-purpose assistants with a free tier you can use daily.
 - **[Poe](https://poe.com/)** — One interface for models from several labs, with a daily free allowance shared across them. `Freemium` `Web` `iOS` `Android` · [alternatives](https://tiorai.com/alternatives/poe-alternatives/)
 - **[Qwen Chat](https://chat.qwen.ai/)** — Alibaba's assistant, free to use, with image and document input and openly licensed models behind it. `Freemium` `Web`
 
+- **[Seb AI](https://sebaioffical.lovable.app)** — Free AI chat with no sign-up, unlimited free-model messages, image generation, and an API for developers. `Freemium` `Web` `API`
+
 ## Writing and editing
 
 Drafting, rewriting, grammar, and translation, without a paywall on the basics.
