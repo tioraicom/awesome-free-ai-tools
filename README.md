@@ -137,6 +137,7 @@ Finding, reading, and keeping track of sources.
 Notes, tasks, meetings, and the glue between them.
 
 - **[AFFiNE](https://affine.pro/)** — Docs and whiteboard in one canvas, self-hostable, with local-first storage. `Open Source` `Web` `Windows` `macOS` `Linux`
+- **[aiFetchly](https://www.aifetchly.com)** — Local-first desktop AI agent for research, document processing, customer communication, and scheduled business workflows. `Freemium` `Open Source`
 - **[Logseq](https://logseq.com/)** — Outliner that stores notes as plain Markdown files you keep, with backlinks between them. `Open Source` `Windows` `macOS` `Linux` `iOS` `Android`
 - **[Notion](https://www.notion.com/)** — Documents, databases, and wikis in one workspace. Personal use is free with unlimited pages. `Freemium` `Web` `Windows` `macOS` `iOS` `Android`
 - **[Obsidian](https://obsidian.md/)** — Markdown notes stored in a local folder, with a large plugin ecosystem. Free for personal use. `Freemium` `Windows` `macOS` `Linux` `iOS` `Android`
