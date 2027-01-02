@@ -67,7 +67,7 @@ Drafting, rewriting, grammar, and translation, without a paywall on the basics.
 - **[DeepL](https://www.deepl.com/)** — Translation that reads noticeably better than the alternatives, free up to a monthly character limit. `Freemium` `Web` `Windows` `macOS` `iOS` `Android` `API`
 - **[Grammarly](https://www.grammarly.com/)** — Grammar and clarity checking in the browser and desktop apps. The free tier catches most real mistakes. `Freemium` `Web` `Windows` `macOS` `Browser Extension`
 - **[Hemingway Editor](https://hemingwayapp.com/)** — Flags long sentences, passive voice, and dense paragraphs. The web editor is free with no account. `Freemium` `Web`
-- **[LanguageTool](https://languagetool.org/)** — Grammar and style checking in more than twenty languages, with an openly licensed engine you can self-host. `Freemium` `Open Source`` `Web` `API` `Browser Extension`
+- **[LanguageTool](https://languagetool.org/)** — Grammar and style checking in more than twenty languages, with an openly licensed engine you can self-host. `Freemium` `Open source`` `Web` `API` `Browser Extension`
 - **[ProWritingAid](https://prowritingaid.com/)** — Long-form editing reports on pacing, repetition, and readability, with a free tier capped by document length. `Freemium` `Web` `Windows` `macOS` `Browser Extension`
 - **[QuillBot](https://quillbot.com/)** — Paraphrasing and summarising with a free mode that has no daily cap on the standard rewrite. `Freemium` `Web` `Browser Extension` · [alternatives](https://tiorai.com/alternatives/quillbot-alternatives/)
 - **[Rytr](https://rytr.me/)** — Short-form copy generator with a genuinely free monthly character allowance and no card required. `Freemium` `Web` `Browser Extension`
@@ -77,68 +77,68 @@ Drafting, rewriting, grammar, and translation, without a paywall on the basics.
 
 Editors, assistants, and agents that write or review code without a subscription.
 
-- **[Aider](https://aider.chat/)** — Terminal pair programmer that edits files in your local repository and commits as it goes. `Open Source`` `CLI`
-- **[Cline](https://cline.bot/)** — VS Code agent that reads the project, runs commands, and asks before applying each change. `Open Source`` `VS Code`
-- **[Continue](https://continue.dev/)** — Autocomplete and chat inside your editor, pointed at whichever model you choose to run. `Open Source`` `VS Code` `JetBrains`
+- **[Aider](https://aider.chat/)** — Terminal pair programmer that edits files in your local repository and commits as it goes. `Open source`` `CLI`
+- **[Cline](https://cline.bot/)** — VS Code agent that reads the project, runs commands, and asks before applying each change. `Open source`` `VS Code`
+- **[Continue](https://continue.dev/)** — Autocomplete and chat inside your editor, pointed at whichever model you choose to run. `Open source`` `VS Code` `JetBrains`
 - **[Cursor](https://cursor.com/)** — Editor built around codebase-aware chat. The hobby tier gives a monthly allowance without a card. `Freemium` `Windows` `macOS` `Linux` · [alternatives](https://tiorai.com/alternatives/cursor-ai-alternatives/)
 - **[GitHub Copilot](https://github.com/features/copilot)** — Completion and chat in common editors, with a free tier that covers a fixed number of requests monthly. `Freemium` `CLI` `VS Code` `JetBrains`
-- **[OpenHands](https://www.all-hands.dev/)** — Software agent that opens files, runs tests, and iterates in a sandbox you host yourself. `Open Source`` `Web` `CLI`
+- **[OpenHands](https://www.all-hands.dev/)** — Software agent that opens files, runs tests, and iterates in a sandbox you host yourself. `Open source`` `Web` `CLI`
 - **[Qodo](https://www.qodo.ai/)** — Test generation and pull request review, with a free tier for individual developers. `Freemium` `Web` `VS Code` `JetBrains`
-- **[Roo Code](https://roocode.com/)** — VS Code agent with switchable modes for architecture, coding, and debugging. Bring your own model key. `Open Source`` `VS Code`
+- **[Roo Code](https://roocode.com/)** — VS Code agent with switchable modes for architecture, coding, and debugging. Bring your own model key. `Open source`` `VS Code`
 - **[Tabnine](https://www.tabnine.com/)** — Code completion with a free tier and an option to run the model on your own hardware. `Freemium` `VS Code` `JetBrains` · [alternatives](https://tiorai.com/alternatives/tabnine-alternatives/)
-- **[Zed](https://zed.dev/)** — Fast native editor with collaborative editing and assistant panels built in rather than bolted on. `Open Source`` `Windows` `macOS` `Linux`
+- **[Zed](https://zed.dev/)** — Fast native editor with collaborative editing and assistant panels built in rather than bolted on. `Open source`` `Windows` `macOS` `Linux`
 
 ## Image generation and editing
 
 Generating, editing, and upscaling images without buying credits first.
 
-- **[ComfyUI](https://www.comfy.org/)** — Node-based interface for image and video diffusion, giving you every step of the pipeline to change. `Open Source`` `Windows` `macOS` `Linux`
+- **[ComfyUI](https://www.comfy.org/)** — Node-based interface for image and video diffusion, giving you every step of the pipeline to change. `Open source`` `Windows` `macOS` `Linux`
 - **[Craiyon](https://www.craiyon.com/)** — Browser image generator that works without an account, funded by ads rather than credits. `Freemium` `Web` `iOS` `Android`
-- **[Fooocus](https://github.com/lllyasviel/Fooocus)** — Local image generator that hides the tuning knobs and asks only for a prompt. `Open Source`` `Windows` `Linux`
+- **[Fooocus](https://github.com/lllyasviel/Fooocus)** — Local image generator that hides the tuning knobs and asks only for a prompt. `Open source`` `Windows` `Linux`
 - **[Ideogram](https://ideogram.ai/)** — Image generator that renders legible text inside images, with a daily free allowance. `Freemium` `Web` `iOS` `Android` · [alternatives](https://tiorai.com/alternatives/ideogram-ai-alternatives/)
-- **[Krita](https://krita.org/)** — Full painting application with community plugins that add local diffusion to the canvas. `Open Source`` `Windows` `macOS` `Linux`
+- **[Krita](https://krita.org/)** — Full painting application with community plugins that add local diffusion to the canvas. `Open source`` `Windows` `macOS` `Linux`
 - **[Leonardo.Ai](https://leonardo.ai/)** — Aimed at game and product art, with daily free tokens that refresh rather than run out. `Freemium` `Web` `iOS` `Android` · [alternatives](https://tiorai.com/alternatives/leonardo-ai-alternatives/)
 - **[Microsoft Designer](https://designer.microsoft.com/)** — Free graphic design tool with text-to-image generation, aimed at social posts and simple layouts. `Freemium` `Web` `iOS` `Android`
 - **[Photopea](https://www.photopea.com/)** — Photoshop-shaped editor that runs in a browser tab, opens PSD files, and is free with ads. `Freemium` `Web`
 - **[Playground](https://playground.com/)** — Canvas editor and generator in one, with a free daily quota and no card required. `Freemium` `Web`
-- **[Stable Diffusion web UI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)** — The long-standing local interface for Stable Diffusion, with an extension ecosystem to match. `Open Source`` `Windows` `macOS` `Linux`
-- **[Upscayl](https://upscayl.org/)** — Desktop image upscaler that runs entirely offline, with no account and no upload. `Open Source`` `Windows` `macOS` `Linux`
+- **[Stable Diffusion web UI](https://github.com/AUTOMATIC1111/stable-diffusion-webui)** — The long-standing local interface for Stable Diffusion, with an extension ecosystem to match. `Open source`` `Windows` `macOS` `Linux`
+- **[Upscayl](https://upscayl.org/)** — Desktop image upscaler that runs entirely offline, with no account and no upload. `Open source`` `Windows` `macOS` `Linux`
 
 ## Video and audio
 
 Editing, transcription, voice, and music where the free tier is worth having.
 
-- **[Audacity](https://www.audacityteam.org/)** — Long-established audio editor, with plugins for noise removal and stem separation. `Open Source`` `Windows` `macOS` `Linux`
+- **[Audacity](https://www.audacityteam.org/)** — Long-established audio editor, with plugins for noise removal and stem separation. `Open source`` `Windows` `macOS` `Linux`
 - **[CapCut](https://www.capcut.com/)** — Video editor with free auto-captions, background removal, and templates aimed at short-form video. `Freemium` `Web` `Windows` `macOS` `iOS` `Android`
 - **[Clipchamp](https://clipchamp.com/)** — Browser video editor bundled with Windows, free for exports up to 1080p with auto-captions included. `Freemium` `Web` `Windows`
 - **[Descript](https://www.descript.com/)** — Edits video by editing the transcript. Free plan covers a limited number of transcription hours monthly. `Freemium` `Web` `Windows` `macOS`
 - **[ElevenLabs](https://elevenlabs.io/)** — Speech synthesis and voice cloning, with a monthly free character allowance that resets. `Freemium` `Web` `API` · [alternatives](https://tiorai.com/alternatives/elevenlabs-alternatives/)
-- **[Kdenlive](https://kdenlive.org/)** — Multi-track video editor with speech-to-text subtitle generation built into the timeline. `Open Source`` `Windows` `macOS` `Linux`
+- **[Kdenlive](https://kdenlive.org/)** — Multi-track video editor with speech-to-text subtitle generation built into the timeline. `Open source`` `Windows` `macOS` `Linux`
 - **[LALAL.AI](https://www.lalal.ai/)** — Splits a track into vocals, drums, bass, and other stems. Free tier processes a few minutes of audio. `Freemium` `Web`
 - **[Riffusion](https://www.riffusion.com/)** — Music generator you can use free in the browser, with full songs and lyric input. `Freemium` `Web`
 - **[Suno](https://suno.com/)** — Generates complete songs with vocals from a text prompt. Free plan gives a daily credit allowance. `Freemium` `Web` `iOS` `Android` · [alternatives](https://tiorai.com/alternatives/suno-ai-alternatives/)
-- **[Whisper](https://github.com/openai/whisper)** — OpenAI's speech recognition model, released under a permissive licence and runnable on a laptop. `Open Source`` `Windows` `macOS` `Linux` `CLI`
+- **[Whisper](https://github.com/openai/whisper)** — OpenAI's speech recognition model, released under a permissive licence and runnable on a laptop. `Open source`` `Windows` `macOS` `Linux` `CLI`
 
 ## Research and learning
 
 Finding, reading, and keeping track of sources.
 
-- **[Anki](https://apps.ankiweb.net/)** — Spaced repetition flashcards with an add-on ecosystem that includes card generation from notes. `Open Source`` `Web` `Windows` `macOS` `Linux` `Android`
+- **[Anki](https://apps.ankiweb.net/)** — Spaced repetition flashcards with an add-on ecosystem that includes card generation from notes. `Open source`` `Web` `Windows` `macOS` `Linux` `Android`
 - **[Connected Papers](https://www.connectedpapers.com/)** — Builds a visual graph of papers related to one you already have. Several free graphs each month. `Freemium` `Web`
 - **[Consensus](https://consensus.app/)** — Searches peer-reviewed papers and summarises what the evidence actually says. Free searches are capped monthly. `Freemium` `Web`
 - **[Elicit](https://elicit.com/)** — Pulls findings out of research papers into a table you can sort. Free credits refresh monthly. `Freemium` `Web`
 - **[NotebookLM](https://notebooklm.google.com/)** — Grounds answers only in documents you upload, with citations back to the source page. `Freemium` `Web`
 - **[ResearchRabbit](https://www.researchrabbit.ai/)** — Follows citation trails outward from papers you like and alerts you when related work appears. `Free` `Web`
 - **[Semantic Scholar](https://www.semanticscholar.org/)** — Free academic search over more than two hundred million papers, with an open API. `Free` `Web` `API`
-- **[Zotero](https://www.zotero.org/)** — Reference manager that captures citations from the browser and formats bibliographies anywhere. `Open Source`` `Windows` `macOS` `Linux` `Browser Extension`
+- **[Zotero](https://www.zotero.org/)** — Reference manager that captures citations from the browser and formats bibliographies anywhere. `Open source`` `Windows` `macOS` `Linux` `Browser Extension`
 
 ## Productivity and notes
 
 Notes, tasks, meetings, and the glue between them.
 
-- **[AFFiNE](https://affine.pro/)** — Docs and whiteboard in one canvas, self-hostable, with local-first storage. `Open Source`` `Web` `Windows` `macOS` `Linux`
-- **[aiFetchly](https://www.aifetchly.com)** — Local-first desktop AI agent for research, document processing, customer communication, and scheduled business workflows. `Freemium` `Open Source`
-- **[Logseq](https://logseq.com/)** — Outliner that stores notes as plain Markdown files you keep, with backlinks between them. `Open Source`` `Windows` `macOS` `Linux` `iOS` `Android`
+- **[AFFiNE](https://affine.pro/)** — Docs and whiteboard in one canvas, self-hostable, with local-first storage. `Open source`` `Web` `Windows` `macOS` `Linux`
+- **[aiFetchly](https://www.aifetchly.com)** — Local-first desktop AI agent for research, document processing, customer communication, and scheduled business workflows. `Freemium` `Open source`
+- **[Logseq](https://logseq.com/)** — Outliner that stores notes as plain Markdown files you keep, with backlinks between them. `Open source`` `Windows` `macOS` `Linux` `iOS` `Android`
 - **[Notion](https://www.notion.com/)** — Documents, databases, and wikis in one workspace. Personal use is free with unlimited pages. `Freemium` `Web` `Windows` `macOS` `iOS` `Android`
 - **[Obsidian](https://obsidian.md/)** — Markdown notes stored in a local folder, with a large plugin ecosystem. Free for personal use. `Freemium` `Windows` `macOS` `Linux` `iOS` `Android`
 - **[Otter.ai](https://otter.ai/)** — Joins meetings and produces a searchable transcript with a summary. Free plan covers a monthly minute allowance. `Freemium` `Web` `iOS` `Android`
@@ -152,12 +152,12 @@ Notes, tasks, meetings, and the glue between them.
 Layouts, interfaces, slides, and diagrams.
 
 - **[Canva](https://www.canva.com/)** — Template-driven design for social posts, slides, and print. The free tier includes background removal. `Freemium` `Web` `Windows` `macOS` `iOS` `Android`
-- **[diagrams.net](https://www.drawio.com/)** — Diagram editor that saves straight to your own storage and runs offline as a desktop app. `Open Source`` `Web` `Windows` `macOS` `Linux`
-- **[Excalidraw](https://excalidraw.com/)** — Hand-drawn-style whiteboard that opens instantly with no account and stores files locally. `Open Source`` `Web`
+- **[diagrams.net](https://www.drawio.com/)** — Diagram editor that saves straight to your own storage and runs offline as a desktop app. `Open source`` `Web` `Windows` `macOS` `Linux`
+- **[Excalidraw](https://excalidraw.com/)** — Hand-drawn-style whiteboard that opens instantly with no account and stores files locally. `Open source`` `Web`
 - **[Figma](https://www.figma.com/)** — Interface design and prototyping in the browser. The free plan covers three collaborative files. `Freemium` `Web` `Windows` `macOS`
 - **[Gamma](https://gamma.app/)** — Generates presentations and documents from an outline, with credits included on the free plan. `Freemium` `Web` · [alternatives](https://tiorai.com/alternatives/gamma-app-alternatives/)
-- **[Mermaid](https://mermaid.js.org/)** — Renders flowcharts and sequence diagrams from a text syntax that lives in your repository. `Open Source`` `Web` `CLI`
-- **[Penpot](https://penpot.app/)** — Design and prototyping tool built on open web standards, free to use hosted or self-hosted. `Open Source`` `Web`
+- **[Mermaid](https://mermaid.js.org/)** — Renders flowcharts and sequence diagrams from a text syntax that lives in your repository. `Open source`` `Web` `CLI`
+- **[Penpot](https://penpot.app/)** — Design and prototyping tool built on open web standards, free to use hosted or self-hosted. `Open source`` `Web`
 - **[Recraft](https://www.recraft.ai/)** — Generates vector illustrations and icons in a consistent style, with a daily free credit allowance. `Freemium` `Web`
 - **[Uizard](https://uizard.io/)** — Turns a sketch or a prompt into an editable interface mockup. Free plan covers two projects. `Freemium` `Web`
 
@@ -165,28 +165,28 @@ Layouts, interfaces, slides, and diagrams.
 
 Notebooks, dashboards, and spreadsheet work.
 
-- **[Apache Superset](https://superset.apache.org/)** — Dashboard and exploration layer over SQL databases, self-hosted with no seat licensing. `Open Source`` `Web`
+- **[Apache Superset](https://superset.apache.org/)** — Dashboard and exploration layer over SQL databases, self-hosted with no seat licensing. `Open source`` `Web`
 - **[Google AI Studio](https://aistudio.google.com/)** — Browser workbench for prompting Gemini models and exporting the call as code, free to use. `Freemium` `Web` `API`
 - **[Google Colab](https://colab.research.google.com/)** — Hosted Python notebooks with a free GPU tier, useful for anything that will not fit on a laptop. `Freemium` `Web`
 - **[Julius](https://julius.ai/)** — Analyses a spreadsheet or CSV in conversation and shows the Python it ran. Free messages are capped monthly. `Freemium` `Web`
-- **[Jupyter](https://jupyter.org/)** — The notebook standard for exploratory data work, running locally or on a server you control. `Open Source`` `Web` `CLI`
+- **[Jupyter](https://jupyter.org/)** — The notebook standard for exploratory data work, running locally or on a server you control. `Open source`` `Web` `CLI`
 - **[Kaggle](https://www.kaggle.com/)** — Free notebooks with GPU time, plus a large public dataset library to practise against. `Free` `Web`
-- **[Metabase](https://www.metabase.com/)** — Question-and-dashboard layer for a database, aimed at people who do not write SQL. `Open Source`` `Web`
+- **[Metabase](https://www.metabase.com/)** — Question-and-dashboard layer for a database, aimed at people who do not write SQL. `Open source`` `Web`
 - **[Rows](https://rows.com/)** — Spreadsheet with live data connectors and built-in analysis prompts. Free plan covers personal use. `Freemium` `Web`
 
 ## Running models on your own machine
 
 Local inference, so nothing leaves the laptop and nothing is metered.
 
-- **[AnythingLLM](https://anythingllm.com/)** — Desktop application that puts a document chat interface over local or hosted models. `Open Source`` `Windows` `macOS` `Linux`
-- **[GPT4All](https://www.nomic.ai/gpt4all)** — Desktop chat over local models with document indexing, and it runs on a CPU if that is what you have. `Open Source`` `Windows` `macOS` `Linux`
-- **[Jan](https://jan.ai/)** — Offline chat application with a model library and an OpenAI-compatible server built in. `Open Source`` `Windows` `macOS` `Linux`
-- **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — The inference engine most local tools are built on, tuned to run well without a datacentre GPU. `Open Source`` `Windows` `macOS` `Linux` `CLI`
+- **[AnythingLLM](https://anythingllm.com/)** — Desktop application that puts a document chat interface over local or hosted models. `Open source`` `Windows` `macOS` `Linux`
+- **[GPT4All](https://www.nomic.ai/gpt4all)** — Desktop chat over local models with document indexing, and it runs on a CPU if that is what you have. `Open source`` `Windows` `macOS` `Linux`
+- **[Jan](https://jan.ai/)** — Offline chat application with a model library and an OpenAI-compatible server built in. `Open source`` `Windows` `macOS` `Linux`
+- **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — The inference engine most local tools are built on, tuned to run well without a datacentre GPU. `Open source`` `Windows` `macOS` `Linux` `CLI`
 - **[LM Studio](https://lmstudio.ai/)** — Desktop application for downloading and running open-weight models, with a local server mode. `Free` `Windows` `macOS` `Linux`
-- **[LocalAI](https://localai.io/)** — Drop-in replacement for the OpenAI API that serves local models for text, images, and audio. `Open Source`` `Windows` `macOS` `Linux` `API`
-- **[Ollama](https://ollama.com/)** — Runs open-weight language models locally from a single command, with an API on localhost. `Open Source`` `Windows` `macOS` `Linux` `CLI`
-- **[Open WebUI](https://openwebui.com/)** — Self-hosted chat front end for local model servers, with document upload and user accounts. `Open Source`` `Web`
-- **[vLLM](https://docs.vllm.ai/)** — Serving engine for open-weight models, aimed at throughput when you are hosting for more than yourself. `Open Source`` `Linux` `API`
+- **[LocalAI](https://localai.io/)** — Drop-in replacement for the OpenAI API that serves local models for text, images, and audio. `Open source`` `Windows` `macOS` `Linux` `API`
+- **[Ollama](https://ollama.com/)** — Runs open-weight language models locally from a single command, with an API on localhost. `Open source`` `Windows` `macOS` `Linux` `CLI`
+- **[Open WebUI](https://openwebui.com/)** — Self-hosted chat front end for local model servers, with document upload and user accounts. `Open source`` `Web`
+- **[vLLM](https://docs.vllm.ai/)** — Serving engine for open-weight models, aimed at throughput when you are hosting for more than yourself. `Open source`` `Linux` `API`
 
 ## Free API access and model hosting
 
